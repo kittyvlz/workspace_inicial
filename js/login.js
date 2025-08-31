@@ -16,7 +16,11 @@ document.getElementById('loginForm').addEventListener('submit', function(event) 
     // Se toma siempre como válido según la consigna
     alert('Autenticación exitosa. Redireccionando...');
 
-    localStorage.setItem('sesionIniciada', 'true');
-    window.location.href = 'index.html'; // Cambia 'index.html' por la URL de tu sitio de portada
-});
 
+    // Guardar los datos de la sesión
+    localStorage.setItem('sesionIniciada', 'true');
+    localStorage.setItem('usuario', username); // <--- Se añadio esto !!!
+
+    // Redireccionar a la página principal
+    window.location.href = 'index.html';
+});

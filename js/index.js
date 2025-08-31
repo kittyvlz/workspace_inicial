@@ -1,3 +1,16 @@
+// Espera a que todo el contenido del HTML se cargue antes de ejecutar el script
+document.addEventListener('DOMContentLoaded', function() {
+    // Carga el nombre de usuario localStorage
+    const usuario = localStorage.getItem('usuario');
+        // Encuentra el elemento en la barra de navegación por su id
+        const elementoUsuario = document.getElementById('nombre-usuario');
+        // Actualiza el contenido del elemento con el nombre del usuario
+        elementoUsuario.textContent = usuario;
+    }); 
+    //Esto es nuevo
+
+
+
 document.addEventListener("DOMContentLoaded", function(){
     document.getElementById("autos").addEventListener("click", function() {
         localStorage.setItem("catID", 101);
