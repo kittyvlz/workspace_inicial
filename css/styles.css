@@ -1,7 +1,222 @@
 /* ---------------- RESET BÁSICO ---------------- */
-* {
-  margin: 0;
-  padding: 0;
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'verdana';
+}
+
+/*login*/
+
+.bloque {
+display: flex;
+height: 100vh;
+margin: 0px;
+padding: 0px;
+overflow: hidden;
+}
+
+.star_bloque {
+display: flex;
+width: 100%;
+height: 100%;
+background-image: url('../img/toys_indexPORTADA.jpg');
+background-repeat: repeat;
+background-position: center;
+background-size: auto;
+    
+}
+
+.end_bloque {
+display: flex;
+background-color: #535b54;
+padding: 20px;
+width: 100%;
+height: 100%;
+justify-content: center;
+}
+
+.formulario {
+display: block;
+justify-content: center;
+align-content: center;
+width: 350px;
+}
+
+.caja-form {
+background-color: #626C66;
+border-radius: 8px;
+padding: 40px;
+box-shadow: 0 4px 8px #2a2828;
+height: auto;
+text-align: center;
+height: 350px;
+}
+
+
+.caja-form h1 {
+font-size: 2rem;
+margin: 32px;
+color:#f2efe9 ;
+}
+
+.controles>input {
+width: 90%;
+background: #c5c5c5;
+border-radius: 8px;
+margin-bottom: 1rem;
+padding: 10px;
+justify-items: start;
+}
+
+.controles input:hover {
+background-color: rgb(248, 244, 245);
+}
+
+.boton {
+justify-items: center;
+font-size: 1.1rem;
+background-color: #dc7712;
+border-radius: 8px;
+border: 1px solid #fff;
+color: #fff;
+padding: 6px 15px;
+font-weight: 600;
+text-decoration: none;
+margin-top: 20px;
+
+}
+/* PRODUCT */
+.jumbotron,
+.card-body,
+.container,
+.site-header {
+  font-family: 'Verdana', serif !important;
+}
+
+p.text-danger.fw-bold {
+  color: #ea7317 !important;
+}
+
+.jumbotron .display-4 {
+  font-weight: bold;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+.bd-placeholder-img {
+  font-size: 1.125rem;
+  text-anchor: middle;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+@media (min-width: 768px) {
+  .bd-placeholder-img-lg {
+    font-size: 3.5rem;
+  }
+}
+
+.jumbotron {
+  height: 50vh;
+  padding: 5em inherit;
+  margin-bottom: 0;
+  background-color: #53C0FB;
+  background: url('../img/cover_back.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: black;
+  font-weight: bold;
+}
+
+@media (min-width: 768px) {
+  .jumbotron {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+}
+
+.jumbotron p:last-child {
+  margin-bottom: 0;
+}
+
+.jumbotron-heading {
+  font-weight: 300;
+}
+
+.jumbotron .container {
+  max-width: 40rem;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 10px;
+  text-shadow: 1px 1px 2px grey;
+}
+
+.jumbotron .lead {
+  font-size: 38px;
+}
+
+footer {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+footer p {
+  margin-bottom: .25rem;
+}
+
+.site-header a {
+  color: white;
+  transition: ease-in-out color .15s;
+}
+
+.site-header .dropdown-menu a {
+  color: black;
+}
+
+.dropzone {
+  border: 2px dashed #0087F7;
+  border-radius: 5px;
+  background: white;
+}
+
+.img-fit {
+  max-height: 100%;
+}
+
+.alert {
+  position: fixed;
+  top: 80px;
+  width: 50%;
+  left: 50%;
+  transform: translate(-50%, 0);
+}
+
+.lds-ring {
+  display: inline-block;
+  position: relative;
+  width: 64px;
+  height: 64px;
+  top: 50%;
+  left: 50%;
+}
+
+.cursor-active {
+  cursor: pointer;
+}
+
+.left {
+  float: left;
+  padding: 4px;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.lds-ring div {
   box-sizing: border-box;
   font-family: 'Verdana', sans-serif;
 }
@@ -151,3 +366,23 @@
     padding: 12px;
   }
 }
+.checked {
+
+color: orange;
+}
+
+
+@media (max-width: 768px) {
+  #products-container .col-md-4 {
+    flex: 0 0 50%;  /* ocupa el 50% */
+    max-width: 50%; /* 2 columnas */
+  }
+}
+@media (max-width: 576px) {
+  #products-container .col-md-4 {
+    flex: 0 0 100%;  /* ocupa el 100% */
+    max-width: 100%; /* 1 columna */
+  }
+}
+
+
