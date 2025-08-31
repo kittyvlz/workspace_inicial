@@ -1,190 +1,153 @@
-.jumbotron,
-.card-body,
-.container,
-.site-header {
-  font-family: 'Verdana', serif !important;
-}
-
-.jumbotron .display-4 {
-  font-weight: bold;
-}
-
-nav a {
-  text-decoration: none;
-}
-
-.bd-placeholder-img {
-  font-size: 1.125rem;
-  text-anchor: middle;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
-  user-select: none;
-}
-
-@media (min-width: 768px) {
-  .bd-placeholder-img-lg {
-    font-size: 3.5rem;
-  }
-}
-
-.jumbotron {
-  height: 50vh;
-  padding: 5em inherit;
-  margin-bottom: 0;
-  background-color: #53C0FB;
-  background: url('../img/cover_back.png');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  color: black;
-  font-weight: bold;
-}
-
-@media (min-width: 768px) {
-  .jumbotron {
-    padding-top: 6rem;
-    padding-bottom: 6rem;
-  }
-}
-
-.jumbotron p:last-child {
-  margin-bottom: 0;
-}
-
-.jumbotron-heading {
-  font-weight: 300;
-}
-
-.jumbotron .container {
-  max-width: 40rem;
-  background-color: rgba(255, 255, 255, 0.5);
-  border-radius: 10px;
-  text-shadow: 1px 1px 2px grey;
-}
-
-.jumbotron .lead {
-  font-size: 38px;
-}
-
-footer {
-  padding-top: 3rem;
-  padding-bottom: 3rem;
-}
-
-footer p {
-  margin-bottom: .25rem;
-}
-
-.site-header a {
-  color: white;
-  transition: ease-in-out color .15s;
-}
-
-.site-header .dropdown-menu a {
-  color: black;
-}
-
-.dropzone {
-  border: 2px dashed #0087F7;
-  border-radius: 5px;
-  background: white;
-}
-
-.img-fit {
-  max-height: 100%;
-}
-
-.alert {
-  position: fixed;
-  top: 80px;
-  width: 50%;
-  left: 50%;
-  transform: translate(-50%, 0);
-}
-
-.lds-ring {
-  display: inline-block;
-  position: relative;
-  width: 64px;
-  height: 64px;
-  top: 50%;
-  left: 50%;
-}
-
-.cursor-active {
-  cursor: pointer;
-}
-
-.left {
-  float: left;
-  padding: 4px;
-  background-color: rgba(255, 255, 255, 0.5);
-}
-
-.lds-ring div {
+/* ---------------- RESET BÁSICO ---------------- */
+* {
+  margin: 0;
+  padding: 0;
   box-sizing: border-box;
-  display: block;
-  position: absolute;
-  width: 51px;
-  height: 51px;
-  margin: 6px;
-  border: 6px solid #fff;
-  border-radius: 50%;
-  animation: lds-ring 1.2s cubic-bezier(0.5, 0, 0.5, 1) infinite;
-  border-color: #fff transparent transparent transparent;
+  font-family: 'Verdana', sans-serif;
 }
 
-.lds-ring div:nth-child(1) {
-  animation-delay: -0.45s;
+/* ---------------- CONTENEDOR PRINCIPAL ---------------- */
+.bloque {
+  display: flex;
+  flex-direction: row; /* en desktop arranca como 2 columnas */
+  height: 100vh;       /* ocupa toda la altura de la pantalla */
+  overflow: hidden;
 }
 
-.lds-ring div:nth-child(2) {
-  animation-delay: -0.3s;
+/* ---------------- LADO IZQUIERDO (IMAGEN) ---------------- */
+.star_bloque {
+  flex: 1; /* ocupa mitad de la pantalla */
+  background-image: url('../img/toys_indexPORTADA.jpg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover; /* que se adapte bien */
 }
 
-.lds-ring div:nth-child(3) {
-  animation-delay: -0.15s;
+/* ---------------- LADO DERECHO (FORMULARIO) ---------------- */
+.end_bloque {
+  flex: 1; /* otra mitad */
+  background-color: #535b54;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
 }
 
-@keyframes lds-ring {
-  0% {
-    transform: rotate(0deg);
+/* ---------------- FORMULARIO ---------------- */
+.formulario {
+  width: 350px;
+}
+
+.caja-form {
+  background-color: #626C66;
+  border-radius: 8px;
+  padding: 40px;
+  box-shadow: 0 4px 8px #2a2828;
+  text-align: center;
+}
+
+.caja-form h1 {
+  font-size: 2rem;
+  margin-bottom: 32px;
+  color: #f2efe9;
+}
+
+/* Inputs */
+.controles > input {
+  width: 90%;
+  background: #c5c5c5;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  padding: 10px;
+  border: none;
+  font-size: 1rem;
+}
+
+.controles input:hover {
+  background-color: rgb(248, 244, 245);
+}
+
+/* Botón */
+.boton {
+  font-size: 1.1rem;
+  background-color: #dc7712;
+  border-radius: 8px;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 10px 15px;
+  font-weight: 600;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.boton:hover {
+  background-color: #e68727;
+}
+
+/* ---------------- RESPONSIVIDAD ---------------- */
+
+/* TABLET (768–1024 px) */
+@media screen and (max-width: 1024px) and (min-width: 768px) {
+  .bloque {
+    flex-direction: column; /* se apilan */
   }
 
-  100% {
-    transform: rotate(360deg);
+  .star_bloque {
+    width: 100%;
+    height: 40vh; /* ocupa parte de arriba */
+  }
+
+  .end_bloque {
+    width: 100%;
+    height: auto;
+    padding: 40px 20px;
+  }
+
+  .formulario {
+    width: 80%; /* más ancho en tablet */
+  }
+
+  .caja-form h1 {
+    font-size: 1.8rem;
   }
 }
 
-.signin {
-  width: 100%;
-  max-width: 330px;
-  padding: 15px;
-  margin: auto;
-}
+/* SMARTPHONE (menos de 480 px, ej iPhone SE) */
+@media screen and (max-width: 480px) {
+  .bloque {
+    flex-direction: column;
+  }
 
-#spinner-wrapper {
-  position: fixed;
-  background-color: rgba(0, 0, 0, 0.5);
-  width: 100%;
-  height: 100%;
-  top: 0;
-  left: 0;
-  z-index: 1021;
-  display: none;
-}
+  .star_bloque {
+    display: none; /* ocultamos la imagen */
+  }
 
-main {
-  min-height: calc(100vh - 210px);
-}
+  .end_bloque {
+    width: 100%;
+    padding: 20px 10px;
+  }
 
-a.custom-card,
-a.custom-card:hover {
-  color: inherit;
-  text-decoration: inherit;
-}
+  .formulario {
+    width: 100%; /* ocupa todo */
+  }
 
-.checked {
-  color: orange;
+  .caja-form {
+    padding: 20px;
+  }
+
+  .caja-form h1 {
+    font-size: 1.5rem;
+  }
+
+  .controles > input {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .boton {
+    width: 100%;
+    font-size: 1rem;
+    padding: 12px;
+  }
 }
