@@ -278,6 +278,21 @@ a.custom-card:hover {
 }
 
 .checked {
-  color: orange;
+color: orange;
 }
+
+
+@media (max-width: 768px) {
+  #products-container .col-md-4 {
+    flex: 0 0 50%;  /* ocupa el 50% */
+    max-width: 50%; /* 2 columnas */
+  }
+}
+@media (max-width: 576px) {
+  #products-container .col-md-4 {
+    flex: 0 0 100%;  /* ocupa el 100% */
+    max-width: 100%; /* 1 columna */
+  }
+}
+
 
