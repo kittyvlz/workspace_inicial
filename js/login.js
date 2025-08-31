@@ -16,6 +16,7 @@ document.getElementById('loginForm').addEventListener('submit', function(event) 
     // Se toma siempre como válido según la consigna
     alert('Autenticación exitosa. Redireccionando...');
 
+
     // Guardar los datos de la sesión
     localStorage.setItem('sesionIniciada', 'true');
     localStorage.setItem('usuario', username); // <--- Se añadio esto !!!
